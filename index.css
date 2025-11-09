@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+
+}
+
+nav{
+    height: 80px;
+    width: 100wh;
+    padding: 10px 150px;
+    background-color: white;
+    border: 2px solid red;
+    border-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* margin: 0px 60px; */
+    
+}
+
+#nav-logo{
+    display: flex;
+    height: 100%;
+    gap: 5px;
+    width: fit-content;
+    align-items: center;
+
+
+}
+
+#nav-logo img{
+    height: 50px;
+    width: 100px;
+}
+
+#nav-logo h1{
+    color: rgb(85, 23, 22);
+    font-family: ixi-sans,sans-serif;
+    font-weight: 800;
+}
+
+#nav-logo h1 span{
+    color: rgb(191, 38, 41);
+    font-family: ixi-sans,sans-serif;
+
+}
+
+#nav-left-portion{
+    height: 100%;
+    width: fit-content;
+    display: flex;
+    gap: 13px;
+
+
+}
+
+#nav-left-portion div{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    /* border: 1px solid orange; */
+
+}
+
+#nav-left-portion div h3{
+    color: rgb(92, 91, 91);
+    font-weight: 600;
+    font-size: 16px;
+    font-family: ixi-sans,sans-serif;
+}
+
+#nav-left-portion div span{
+    color: rgb(92, 91, 91);
+}
+
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+#poster{
+    height: auto;
+    width: 100wh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#poster img{
+    height: auto;
+    width: 100%;
+}
+
+#poster-box{
+    position: absolute;
+    margin-bottom: 10px;
+    height: 150px;
+    width: 80%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
