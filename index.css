@@ -106,4 +106,140 @@ nav{
     width: 80%;
     background-color: rgb(255, 255, 255);
     border-radius: 20px;
+    /* border: 2px solid rgb(255, 38, 0); */
+    display: flex;
+    flex-direction: column;
+}
+
+
+#poster-box-layer1{
+    /* border: 2px solid blue; */
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: ixi-sans,sans-serif;
+    font-weight: lighter;
+    font-size: 14px;
+
+}
+
+#transport-vehicle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 2px solid rgb(255, 0, 55); */
+    gap: 25px;
+    height: 50px;
+    margin-left: 35px;
+
+    
+}
+
+#transport-vehicle div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* border: 2px solid rgb(24, 148, 104); */
+    height: 90%;
+
+
+}
+
+#transport-vehicle div img{
+    height: 40px;
+}
+
+#transport-vehicle div h4{
+    margin-top: 10px;
+}
+
+#poster-heading{
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+#poster-box-layer2{
+    /* border: 2px solid rgb(0, 255, 85); */
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin: 0px 20px 20px 20px;
+    border-radius: 20px;
+    /* box-sizing: border-box; */
+    overflow: hidden;
+}
+
+/* #poster-box-layer2 div{
+    height: 100%;
+
+    display: flex;
+    gap: 2px;
+    border: 2px solid orange;
+    align-items: center;
+    justify-content: center;
+    
+} */
+
+#destination-inputs{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    gap: 2px;
+
+    border: 2px solid orange;
+    align-items: center;
+    justify-content: center;
+    /* width: 50%; */
+    /* border: 2px solid orange; */
+
+}
+
+#poster-box-layer2 div input{
+    height: 100%;
+    width: 90%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-family: ixi-sans,sans-serif;
+    font-weight: 500;
+    padding-left: 10px;
+    border: 2px solid lightgray;
+    background-color: rgb(235, 228, 228);
+
+}
+
+#destination-inputs div span{
+    position: absolute;
+    border: 2px solid gray;
+    border-radius: 50%;
+    background-color: white;
+}
+
+#poster-box-layer2_right{
+    height: 100%;
+    width: 40%;
+    /* border: 2px solid purple; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* background-color: red; */
+    /* margin-right: 40px; */
+    border-radius: 0px 20px 20px 0px;
+        align-items: center;
+    justify-content: center;
+
+}
+
+
+#poster-box-layer2_right div{
+    border: 1px solid rgb(0, 255, 47);
+    height: 100%;
+    width: 25%;
+    align-items: center;
+    justify-content: center;
+
+
 }
